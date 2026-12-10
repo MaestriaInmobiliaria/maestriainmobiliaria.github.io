@@ -1,0 +1,104 @@
+codigo: "NX-00371"
+titulo: "Departamento en venta, Laguna Tres Pascualas, Concepción"
+operacion: venta
+tipo: departamento
+estado: disponible
+destacada: false
+precio: 2000
+moneda: UF
+comuna: "Concepción"
+ciudad: "Concepción"
+sector: "Laguna Tres Pascualas"
+dormitorios: 1
+banos: 1
+estacionamientos: 0
+superficie_util: 24
+caracteristicas:
+  - "Quincho"
+  - "Estacionamiento de visitas"
+  - "Sala multiuso"
+  - "Gimnasio"
+  - "Conserjería 24h"
+  - "Ascensor"
+  - "Terraza"
+  - "Cocina equipada"
+  - "Lavandería"
+  - "Vista panorámica"
+  - "Amoblado"
+  - "Admite mascotas"
+descripcion: |
+  **VIVE FRENTE A LA LAGUNA TRES PASCUALAS, A PASOS DEL CENTRO Y DE LAS MEJORES UNIVERSIDADES**
+
+  Departamento home studio de 25 m² en el piso 13, frente a la Laguna Tres Pascualas, en pleno corazón de Concepción.
+
+  Un espacio luminoso, moderno y bien aprovechado, a pasos del Centro y de las mejores universidades, con vista despejada de la ciudad desde su balcón.
+
+  Tendrás comercio, servicios y locomoción a mano. Una excelente opción pensada para estudiantes, profesionales e inversionistas.
+
+  **AMBIENTE PRINCIPAL (HOME STUDIO)**
+
+  Un solo espacio integrado que reúne zona de dormitorio, comedor y estar, con piso de porcelanato, cortinas roller y ventanales que llenan de luz natural el departamento, con orientación oeste y sol de tarde. Cuenta con closet y la distribución justa para vivir sin complicaciones.
+
+  **COCINA**
+
+  Cocina 100% equipada, con encimera, horno, extractor de vapores, horno microondas y refrigerador, además de mueble de cocina con buena capacidad de guardado e iluminación LED bajo los muebles, abierta al espacio principal para que nada quede lejos.
+
+  **BAÑO**
+
+  Baño completo con ducha cerrada con cristal, mueble de lavamanos flotante con espejo y revestimiento en cerámica, de terminaciones modernas y fácil mantención.
+
+  **BALCÓN Y VISTA**
+
+  Balcón con vista despejada hacia la ciudad, ideal para el café de la mañana o para disfrutar de las tardes de sol en altura.
+
+  **LAVADORA/SECADORA**
+
+  El baño cuenta con conexión y espacio para instalar una lavadora/secadora, para tener tu lavandería dentro del departamento.
+
+  **EDIFICIO Y ÁREAS COMUNES**
+
+  Edificio de 15 niveles, construido el año 2020, con ascensor, conserjería, seguridad 24/7 con cámaras, gimnasio, quincho, sala multiuso y lavandería concesionada, además de estacionamiento de visitas. Admite mascotas.
+
+  **GASTOS COMUNES Y CONTRIBUCIONES**
+
+  Gastos comunes de $30.000 aproximados, que incluyen agua caliente, y exento de contribuciones.
+
+  **MOBILIARIO**
+
+  El valor incluye los muebles: es todo incluido. Todo lo que se ve en las fotos queda en el departamento: cama con ropa de cama, veladores y lámpara, televisor, mesa de comedor con sillas, calefactor, cuadros, refrigerador, horno microondas, hervidor y tostadora, además de la mesa y el banquito del balcón. Para llegar y habitar.
+
+  **SUBSIDIO**
+
+  Aplica subsidio.
+
+  **VALOR**
+
+  Precio: 2.000 UF [$82.728.340]. Agenda tu visita y conoce este departamento antes de que otra persona lo haga por ti.
+fotos:
+  - 01.jpg
+  - 02.jpg
+  - 03.jpg
+  - 04.jpg
+  - 05.jpg
+  - 06.jpg
+  - 07.jpg
+  - 08.jpg
+  - 09.jpg
+  - 10.jpg
+  - 11.jpg
+  - 12.jpg
+  - 13.jpg
+  - 14.jpg
+  - 15.jpg
+  - 16.jpg
+  - 17.jpg
+  - 18.jpg
+  - 19.jpg
+  - 20.jpg
+agente: jonathan-fox
+url_convecta: ""
+lat: null
+lng: null
+ubicacion_aprox:
+  lat: -36.81347
+  lng: -73.04329
