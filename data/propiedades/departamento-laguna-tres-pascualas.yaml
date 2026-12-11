@@ -12,7 +12,7 @@ sector: "Laguna Tres Pascualas"
 dormitorios: 1
 banos: 1
 estacionamientos: 0
-superficie_util: 24
+superficie_util: 25
 caracteristicas:
   - "Quincho"
   - "Estacionamiento de visitas"
