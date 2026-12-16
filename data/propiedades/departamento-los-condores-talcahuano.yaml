@@ -4,8 +4,8 @@ operacion: venta
 tipo: departamento
 estado: disponible
 destacada: false
-precio: 2290
-moneda: UF
+precio: 92000000
+moneda: CLP
 comuna: "Talcahuano"
 ciudad: "Talcahuano"
 sector: "Denavi Sur"
@@ -67,7 +67,7 @@ descripcion: |
   El mobiliario que aparece en las fotografías no forma parte de la venta; el
   departamento se entrega sin amoblar.
 
-  Valor: 2.290 UF. Agenda tu visita hoy y conoce en persona este departamento
+  Valor: $92.000.000. Agenda tu visita hoy y conoce en persona este departamento
   en Denavi Sur, a minutos del Centro y del Mall del Trébol.
 fotos:
   - 01.jpg
