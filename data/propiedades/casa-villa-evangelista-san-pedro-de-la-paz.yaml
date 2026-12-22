@@ -1,0 +1,94 @@
+codigo: "NX-00570"
+titulo: "Casa en venta, Villa Evangelista, San Pedro de la Paz"
+operacion: venta
+tipo: casa
+estado: disponible
+destacada: false
+precio: 76000000
+moneda: CLP
+comuna: "San Pedro de la Paz"
+ciudad: "San Pedro de la Paz"
+sector: "Villa Evangelista"
+dormitorios: 3
+banos: 3
+estacionamientos: 2
+superficie_util: 125
+superficie_terreno: 65
+caracteristicas:
+  - "Casa esquina de 3 niveles (2 pisos más mansarda)"
+  - "3 dormitorios y 3 baños"
+  - "Garaje techado para 2 vehículos"
+  - "Loggia y patio"
+  - "Ventanas termopanel y calefacción a combustión lenta incluida"
+  - "Cámaras de seguridad con acceso por aplicación"
+  - "Apta para subsidio"
+descripcion: |
+  **CASA ESQUINA DE 3 PISOS CON GARAJE TECHADO, LISTA PARA TU FAMILIA**
+
+  Casa esquina de 125 m² construidos en 3 niveles (dos pisos más mansarda), ubicada en sector Villa Evangelista, Boca Sur, San Pedro de la Paz.
+
+  Ideal para familias que buscan espacio, buena iluminación natural y seguridad, en un pasaje residencial de la comuna.
+
+  **LIVING Y COMEDOR**
+
+  Espacios cómodos con ventanas termopanel y calefacción a combustión lenta que queda con la casa. Comedor de diario y piso de porcelanato en el comedor.
+
+  **COCINA**
+
+  Cocina independiente con loggia. Los muebles de cocina y la estufa de cocina quedan con la propiedad.
+
+  **DORMITORIOS**
+
+  3 dormitorios con piso flotante y ventanas termopanel en el 1.er y 2.º piso. La mansarda suma un nivel adicional con ventanas PVC, versátil como estudio, sala de estar o espacio de trabajo.
+
+  **BAÑOS**
+
+  3 baños con piso cerámico, distribuidos en los distintos niveles de la casa.
+
+  **PATIO**
+
+  Patio para disfrutar al aire libre y espacio techado de apoyo.
+
+  **ESTACIONAMIENTO**
+
+  Garaje techado con capacidad para 2 vehículos, de uso y goce exclusivo.
+
+  **SEGURIDAD Y TECNOLOGÍA**
+
+  Protecciones en ventanas y cámaras de seguridad con acceso por aplicación, además de encendido de luces desde el celular. Casa esquina con cortafuego.
+
+  **SUBSIDIO**
+
+  Apta para subsidio.
+
+  **VALOR**
+
+  Valor: $76.000.000. Agenda hoy tu visita y conoce esta casa.
+fotos:
+  - 01.jpg
+  - 02.jpg
+  - 03.jpg
+  - 04.jpg
+  - 05.jpg
+  - 06.jpg
+  - 07.jpg
+  - 08.jpg
+  - 09.jpg
+  - 10.jpg
+  - 11.jpg
+  - 12.jpg
+  - 13.jpg
+  - 14.jpg
+  - 15.jpg
+  - 16.jpg
+  - 17.jpg
+  - 18.jpg
+  - 19.jpg
+  - 20.jpg
+agente: jonathan-fox
+url_convecta: ""
+lat: null
+lng: null
+ubicacion_aprox:
+  lat: -36.83821
+  lng: -73.14474
