@@ -1,0 +1,77 @@
+codigo: "NX-00581"
+titulo: "Casa en venta, Peñuelas 3, Hualpén"
+operacion: venta
+tipo: casa
+estado: disponible
+destacada: false
+precio: 65000000
+moneda: CLP
+comuna: "Hualpén"
+ciudad: "Concepción"
+sector: "Peñuelas 3"
+dormitorios: 4
+banos: 1
+estacionamientos: 1
+superficie_util: 73
+superficie_terreno: 86
+caracteristicas:
+  - "Casa de dos pisos, construida en 2006"
+  - "4 dormitorios: uno en el primer piso y tres en el segundo"
+  - "Estufa a leña en el living"
+  - "Estacionamiento al frente con portón"
+descripcion: |
+  **TU NUEVO HOGAR TE ESPERA EN PEÑUELAS 3, HUALPÉN**
+
+  Casa de dos pisos con 4 dormitorios, ubicada en el sector Peñuelas 3, Hualpén, a pasos de supermercados y Cesfam.
+
+  Una buena opción para familias que buscan vivir cerca de comercio y servicios de salud, con locomoción a mano.
+
+  **LIVING Y COMEDOR**
+  Espacio amplio en el primer piso, con cerámica en el piso y buena luz natural. La escalera y la estufa a leña forman parte del ambiente, ideal para los días de invierno.
+
+  **COCINA**
+  Cocina conectada con el comedor, con salida lateral y espacio para refrigerador, lavadora y mueble de cocina.
+
+  **DORMITORIOS**
+  Cuenta con 4 dormitorios. En el primer piso hay un dormitorio amplio. En el segundo piso hay tres: el principal, luminoso y con gran ventana, y otros dos con ventanas y buena luz natural. Todos tienen piso flotante.
+
+  **BAÑO**
+  Baño con ducha, lavamanos y ventana.
+
+  **ESTACIONAMIENTO**
+  Estacionamiento al frente de la casa, con portón.
+
+  **PATIO**
+  Pasaje lateral que da acceso a la parte posterior de la casa.
+
+  No aplica subsidio.
+
+  Valor: $65.000.000. Solicita tu visita a esta propiedad por WhatsApp.
+fotos:
+  - 01.jpg
+  - 02.jpg
+  - 03.jpg
+  - 04.jpg
+  - 05.jpg
+  - 06.jpg
+  - 07.jpg
+  - 08.jpg
+  - 09.jpg
+  - 10.jpg
+  - 11.jpg
+  - 12.jpg
+  - 13.jpg
+  - 14.jpg
+  - 15.jpg
+  - 16.jpg
+  - 17.jpg
+  - 18.jpg
+  - 19.jpg
+  - 20.jpg
+agente: jonathan-fox
+url_convecta: ""
+lat: null
+lng: null
+ubicacion_aprox:
+  lat: -36.79984
+  lng: -73.10723

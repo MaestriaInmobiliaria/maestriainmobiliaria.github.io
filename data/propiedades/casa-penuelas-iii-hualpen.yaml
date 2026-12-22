@@ -1,52 +1,59 @@
-codigo: "NX-00581"
-titulo: "Casa en venta, Peñuelas 3, Hualpén"
+codigo: "9456"
+titulo: "Casa pareada en Peñuelas III"
 operacion: venta
 tipo: casa
 estado: disponible
 destacada: false
-precio: 65000000
+precio: 55000000
 moneda: CLP
 comuna: "Hualpén"
 ciudad: "Concepción"
-sector: "Peñuelas 3"
+sector: "Población Peñuelas III"
 dormitorios: 4
 banos: 1
 estacionamientos: 1
-superficie_util: 73
+superficie_util: 138
 superficie_terreno: 86
 caracteristicas:
-  - "Casa de dos pisos, construida en 2006"
-  - "4 dormitorios: uno en el primer piso y tres en el segundo"
-  - "Estufa a leña en el living"
-  - "Estacionamiento al frente con portón"
+  - "Casa pareada de 3 pisos, construida en 2006 (ampliaciones de 2023)"
+  - "Vivienda para remodelar: ampliaciones (tercer piso y cocina) pendientes de regularizar"
+  - "Comedor de diario"
+  - "1 estacionamiento cubierto y patio"
+  - "Piso alfombra en dormitorios, cerámica en baño, cocina y comedor"
+  - "Agua caliente por calefón, gas por balón"
+  - "Estufa a leña (combustión lenta) incluida"
+  - "Techo de zinc y ventanas de aluminio"
+  - "Admite mascotas"
 descripcion: |
-  **TU NUEVO HOGAR TE ESPERA EN PEÑUELAS 3, HUALPÉN**
+  **TU CASA DE 4 DORMITORIOS EN PEÑUELAS, LISTA PARA HACERLA A TU MEDIDA!!!**
 
-  Casa de dos pisos con 4 dormitorios, ubicada en el sector Peñuelas 3, Hualpén, a pasos de supermercados y Cesfam.
+  Casa pareada de tres pisos en la Población Peñuelas III, comuna de Hualpén, con 4 dormitorios, 1 baño, 138 m² construidos y 86 m² de terreno. Una vivienda con espacio para toda la familia y el potencial de dejarla exactamente a tu gusto, a pasos de supermercados y CESFAM.
 
-  Una buena opción para familias que buscan vivir cerca de comercio y servicios de salud, con locomoción a mano.
+  **ESTADO DE LA PROPIEDAD:**
+  Vivienda para remodelar. La construcción original es de 2006 y cuenta con ampliaciones de 2023 (tercer piso y cocina) que están pendientes de regularizar y terminar. Una gran oportunidad para quien busca una casa amplia a un valor accesible y quiere terminarla a su manera. Te entregamos todos los antecedentes en la visita. Importante: al tener ampliaciones sin regularizar, esta propiedad no aplica para subsidio ni para leasing habitacional.
 
-  **LIVING Y COMEDOR**
-  Espacio amplio en el primer piso, con cerámica en el piso y buena luz natural. La escalera y la estufa a leña forman parte del ambiente, ideal para los días de invierno.
+  **COCINA Y COMEDOR:**
+  Cocina independiente con piso cerámico y agua caliente por calefón, junto a un cómodo comedor de diario, también con piso cerámico, para las comidas del día a día.
 
-  **COCINA**
-  Cocina conectada con el comedor, con salida lateral y espacio para refrigerador, lavadora y mueble de cocina.
+  **DORMITORIOS:**
+  Cuatro dormitorios con piso de alfombra y ventanas de aluminio, distribuidos en los distintos niveles de la vivienda, para que cada integrante de la familia tenga su propio espacio.
 
-  **DORMITORIOS**
-  Cuenta con 4 dormitorios. En el primer piso hay un dormitorio amplio. En el segundo piso hay tres: el principal, luminoso y con gran ventana, y otros dos con ventanas y buena luz natural. Todos tienen piso flotante.
+  **BAÑO:**
+  Un baño con piso cerámico.
 
-  **BAÑO**
-  Baño con ducha, lavamanos y ventana.
+  **PATIO Y ESTACIONAMIENTO:**
+  Patio techado, ideal para compartir en familia sin depender del clima, y garage techado para un vehículo dentro del mismo sitio.
 
-  **ESTACIONAMIENTO**
-  Estacionamiento al frente de la casa, con portón.
+  **LAVANDERÍA:**
+  Zona de lavandería conectada por pasillo con la cocina.
 
-  **PATIO**
-  Pasaje lateral que da acceso a la parte posterior de la casa.
+  **CALEFACCIÓN:**
+  Estufa de combustión lenta a leña, que queda incluida en la venta.
 
-  No aplica subsidio.
+  **SERVICIOS Y ENTORNO:**
+  Cuenta con agua corriente, alcantarillado, línea telefónica y acceso a internet, con orientación al sol. Admite mascotas. Se ubica en Peñuelas III, a pasos de supermercados y CESFAM.
 
-  Valor: $65.000.000. Solicita tu visita a esta propiedad por WhatsApp.
+  Valor: $55.000.000. Agenda tu visita con Maestría Inmobiliaria y descubre el potencial de esta casa.
 fotos:
   - 01.jpg
   - 02.jpg
@@ -68,6 +75,13 @@ fotos:
   - 18.jpg
   - 19.jpg
   - 20.jpg
+  - 21.jpg
+  - 22.jpg
+  - 23.jpg
+  - 24.jpg
+  - 25.jpg
+  - 26.jpg
+  - 27.jpg
 agente: jonathan-fox
 url_convecta: ""
 lat: null
