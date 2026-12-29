@@ -2,7 +2,7 @@ codigo: "9641"
 titulo: "Departamento en venta, Costa Norte, San Pedro de la Paz"
 operacion: venta
 tipo: departamento
-estado: disponible
+estado: vendida
 destacada: false
 precio: 60000000
 moneda: CLP
